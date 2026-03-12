@@ -1,0 +1,36 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.cenbox{
+    width: 100%;
+    min-height: 100vh;
+}
+
+.topbox{
+    width: 100%;
+    height: 70px;
+    background-color: antiquewhite;
+    padding: 10px;
+    display:flex ;
+    flex-direction: row;
+    justify-content: space-around;
+}
+
+.head1{
+    width: 300px;
+    background-color: aqua;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.nav{
+    background-color:aquamarine ;
+    width: 50%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
